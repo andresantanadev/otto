@@ -3,8 +3,6 @@
 ![Badge Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Badge C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-> **[INSIRA AQUI UM GIF DO SEU ROBÔ DANÇANDO]**
-> *Um exemplo visual do Otto executando os movimentos deste repositório.*
 
 ## 📝 Sobre o Projeto
 Este repositório contém códigos fontes (sketches) focados em **movimentação e dança** para o robô bípede interativo **Otto** (versão DIY). 
